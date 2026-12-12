@@ -1,6 +1,4 @@
-import {PropTypes} from 'prop-types'
-
-export default function CounterButton({by, incrementMethod, decrementMethod}) {
+export default function CounterButton({by = 5, incrementMethod, decrementMethod}) {
     return (
         <div className="Counter">
             <div>
@@ -14,12 +12,4 @@ export default function CounterButton({by, incrementMethod, decrementMethod}) {
             </div>
         </div>
     )
-}
-
-CounterButton.propTypes = {
-    by: PropTypes.number
-}
-
-CounterButton.defaultProps = {
-    by: 5
 }
